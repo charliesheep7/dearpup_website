@@ -1,11 +1,11 @@
 {
   "puppy-care": 38,
-  "dog-health": 262,
+  "dog-health": 263,
   "dog-training": 28,
   "dog-nutrition": 204,
   "senior-dogs": 46,
   "longevity": 57,
-  "daily-care": 205,
+  "daily-care": 206,
   "dog-breeds": 38,
   "dog-exercise": 1,
   "dog-activities": 1,
@@ -23,5 +23,6 @@
   "training": 1,
   "enrichment": 1,
   "behavior": 1,
+  "grooming": 1,
   "end-of-life": 1
 }
